@@ -8,7 +8,7 @@
   :root {
     --ink: #071F1B; --forest: #10332C; --gold: #D6B477; --gold-soft: rgba(214,180,119,.18);
     --ivory: #F5EBD7; --muted: rgba(245,235,215,.66); --line: rgba(214,180,119,.24);
-    --light: #EEE5CF; --dark: #739174; --danger: #d64545;
+    --light: #EEE5CF; --dark: #739174;
     --bar-h: 52px; --pad: 20px;
     --serif: "Noto Serif TC", "Source Han Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
     --sans: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
@@ -311,7 +311,7 @@
         <div class="pz-line" id="pzLine"></div>
         <div class="muted" id="pzAlt"></div>
         <div id="pzExplain" style="margin-top:6px"></div>
-        <div class="btns three" id="pzReplay">
+        <div class="btns three">
           <button class="act" id="pzFirst" type="button" aria-label="回到題目局面">⏮ 起始</button>
           <button class="act" id="pzPrev" type="button">◀ 上一步</button>
           <button class="act" id="pzNext" type="button">下一步 ▶</button>
@@ -342,7 +342,7 @@
         <div class="caprow"><span class="caplbl" id="botCapLbl"></span><span class="caps" id="botCaps"></span><span class="adv" id="botAdv"></span></div>
       </div>
     </details>
-    <details class="card fold c-moves" id="movesFold">
+    <details class="card fold c-moves">
       <summary><span class="ct">棋譜</span><span class="badge" id="movesBadge"></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <div class="foldbody">
         <ol id="moves"></ol>
@@ -1154,7 +1154,6 @@
   $('pzPrevQ').onclick = () => loadPuzzle(pz.idx - 1);
   $('pzNextQ').onclick = () => loadPuzzle(pz.idx + 1);
   $('flipBtn').onclick = () => { flipped = !flipped; render(); };
-  $('mode').onchange = newGame;
   for (const b of $('modeSeg').children) {
     b.onclick = () => {
       if (b.dataset.v === $('mode').value) return;
