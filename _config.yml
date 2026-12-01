@@ -1,3 +1,4 @@
-# GitHub Pages（Jekyll）設定：測試腳本只在開發時使用，不發布到網站。
+# GitHub Pages（Jekyll）設定：測試腳本與 README 只留在 repo，不發布到網站。
 exclude:
   - tests
+  - README.md
