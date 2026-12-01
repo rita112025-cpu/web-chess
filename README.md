@@ -61,6 +61,7 @@ python -m http.server 8000
 | `engine.js` | 棋規與 AI，已通過標準 perft 測試 |
 | `puzzles.js` | 「猜下一步」題庫 |
 | `tests/verify-puzzles.js` | 用 `engine.js` 驗證題庫：`node tests/verify-puzzles.js` |
+| `tests/ui-test.js` | 瀏覽器操作測試（桌機、模擬 iPhone 13、360px 寬），需要 Playwright：`node tests/ui-test.js`；加上網址可測線上網站 |
 
 ## 其他版本
 
